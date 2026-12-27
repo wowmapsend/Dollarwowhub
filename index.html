@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>DOLLAR WOW HUB | Official Gaming Channel</title>
+<meta name="description" content="Dollar WOW Hub — gaming, PUBG Mobile WOW maps and entertainment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+:root{--red:#ff0000;--bg:#080808;--panel:#141414;--muted:#a1a1a1;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font-family:Poppins,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,90%);margin:auto}
+.nav{position:fixed;z-index:50;top:0;width:100%;height:76px;background:rgba(10,10,10,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font:900 20px Orbitron,sans-serif;letter-spacing:.5px}.logo span,.red{color:var(--red)}
+.links{display:flex;gap:28px;list-style:none}.links a{font-size:12px;font-weight:700;color:#ddd;transition:.2s}.links a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border:1px solid var(--red);background:var(--red);color:white;border-radius:5px;font-size:12px;font-weight:800;transition:.25s;cursor:pointer}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 25px #ff000044}.btn.outline{background:transparent;border-color:#555}
+.burger{display:none;background:none;color:white;border:0;font-size:23px}
+.hero{min-height:90vh;padding:130px 0 80px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 45%,#5b000044,transparent 45%),linear-gradient(120deg,#080808,#111,#080808);position:relative}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(#000,transparent)}
+.hero-inner{position:relative;max-width:800px}.tag{display:inline-block;padding:9px 15px;border:1px solid #ff000066;background:#ff000015;border-radius:30px;color:#ff5555;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:25px}
+h1,h2,h3{font-family:Orbitron,sans-serif}.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.15;font-weight:900}.hero h1 span{color:var(--red);text-shadow:0 0 30px #ff000055}
+.hero p{color:#aaa;line-height:1.9;font-size:14px;max-width:620px;margin:24px 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}
+section{padding:95px 0}.heading{text-align:center;margin-bottom:45px}.heading h2{font-size:clamp(25px,4vw,37px)}.heading p{font-size:13px;color:var(--muted);margin-top:12px}.line{width:60px;height:4px;background:var(--red);border-radius:9px;margin:14px auto}
+.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.panel{background:var(--panel);border:1px solid var(--line);padding:32px;border-radius:12px}.panel h3{font-size:22px;margin-bottom:18px}.panel p{color:#aaa;font-size:13px;line-height:2}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;text-align:center;padding:25px 10px;transition:.25s}.stat:hover,.video:hover{transform:translateY(-6px);border-color:var(--red)}.stat i{color:var(--red);font-size:24px;margin-bottom:12px}.stat strong{display:block;font:700 17px Orbitron}.stat small{color:var(--muted);font-size:11px}
+.videos{background:#0d0d0d}.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.video{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:.25s}.thumb{aspect-ratio:16/9;position:relative;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;transition:.3s}.video:hover img{transform:scale(1.06)}.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--red);width:48px;height:48px;border-radius:50%;display:grid;place-items:center}.vinfo{padding:17px}.vinfo h3{font:600 13px Poppins;line-height:1.6}.vinfo p{font-size:11px;color:var(--muted);margin-top:8px}.vinfo a{display:inline-block;color:#ff5555;font-size:11px;font-weight:800;margin-top:12px}.loading{grid-column:1/-1;text-align:center;padding:40px;color:#aaa}
+.contact-grid{grid-template-columns:.8fr 1.2fr}.contact-info p{color:#aaa;font-size:13px;line-height:1.9;margin:15px 0 25px}.contact-item{display:flex;gap:13px;align-items:center;margin:17px 0;font-size:13px}.contact-item i{width:42px;height:42px;display:grid;place-items:center;background:#ff00001a;color:var(--red);border-radius:8px}
+.form{background:var(--panel);padding:25px;border:1px solid var(--line);border-radius:12px}.form input,.form textarea,.admin input,.admin textarea{width:100%;padding:13px;margin-bottom:14px;background:#080808;border:1px solid #333;border-radius:5px;color:white;outline:none;font:13px Poppins}.form input:focus,.form textarea:focus,.admin input:focus,.admin textarea:focus{border-color:var(--red)}.form textarea{height:130px;resize:vertical}.form button{width:100%}
+footer{background:#050505;border-top:1px solid var(--line);padding:48px 0 20px;text-align:center}footer p{color:#999;font-size:12px;margin:14px 0}.socials{display:flex;justify-content:center;gap:12px;margin:22px 0}.socials a{width:42px;height:42px;border:1px solid #333;background:#171717;border-radius:50%;display:grid;place-items:center;transition:.2s}.socials a:hover{background:var(--red);transform:translateY(-4px)}.copy{border-top:1px solid var(--line);padding-top:18px}
+.admin-fab{position:fixed;right:20px;bottom:20px;z-index:60;width:47px;height:47px;border:0;border-radius:50%;background:var(--red);color:#fff;font-size:17px;box-shadow:0 0 22px #ff000055;cursor:pointer}
+.modal{position:fixed;inset:0;background:#000d;backdrop-filter:blur(10px);z-index:100;display:none;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}
+.admin{width:min(560px,100%);max-height:90vh;overflow:auto;background:#151515;border:1px solid #333;border-radius:12px;padding:25px}.admin h2{font-size:21px;margin:8px 0 18px}.admin label{display:block;color:#bbb;font-size:12px;margin:8px 0}.admin textarea{min-height:80px}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin .secondary{background:#333;border-color:#555}.hint{color:#999;font-size:11px;line-height:1.7;margin:12px 0}.msg{font-size:12px;color:#ff8888;margin-bottom:12px}
+@media(max-width:850px){.video-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.nav{height:68px}.logo{font-size:16px}.burger{display:block}.links{display:none;position:absolute;top:68px;left:0;width:100%;padding:10px 5%;background:#111;flex-direction:column;gap:0;border-bottom:1px solid #333}.links.open{display:flex}.links a{display:block;padding:13px 0}.nav-cta{display:none}.hero{min-height:85vh}.video-grid{grid-template-columns:1fr}section{padding:75px 0}.panel{padding:23px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="container navin">
+<a class="logo" href="#home">DOLLAR<span>WOW</span>HUB</a>
+<ul class="links" id="navLinks"><li><a href="#home">HOME</a></li><li><a href="#about">ABOUT</a></li><li><a href="#videos">VIDEOS</a></li><li><a href="#contact">CONTACT</a></li></ul>
+<a class="btn nav-cta" href="https://www.youtube.com/@dollarwowhub" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> SUBSCRIBE</a>
+<button class="burger" id="burger" aria-label="Open menu"><i class="fa fa-bars"></i></button>
+</div></header>
+
+<section class="hero" id="home"><div class="container"><div class="hero-inner">
+<div class="tag"><i class="fa fa-gamepad"></i> GAMING CONTENT CREATOR</div>
+<h1 id="heroTitle">WELCOME TO<br><span>DOLLAR WOW HUB</span></h1>
+<p id="heroDescription">Gaming, creativity and entertainment. Explore PUBG Mobile, WOW maps, challenges and the latest videos.</p>
+<div class="actions"><a class="btn" href="#videos"><i class="fa fa-play"></i> WATCH VIDEOS</a><a class="btn outline" href="https://www.youtube.com/@dollarwowhub" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> SUBSCRIBE NOW</a></div>
+</div></div></section>
+
+<section id="about"><div class="container">
+<div class="heading"><h2>ABOUT <span class="red">MY CHANNEL</span></h2><div class="line"></div><p>Get to know Dollar WOW Hub</p></div>
+<div class="about-grid">
+<div class="panel"><h3>WHO IS <span class="red">DOLLAR WOW HUB?</span></h3><p id="aboutText">Dollar WOW Hub is a gaming content channel featuring PUBG Mobile, WOW maps, creative gameplay and gaming entertainment. Subscribe and become part of the community!</p><br><a class="btn" href="https://www.youtube.com/@dollarwowhub" target="_blank" rel="noopener">EXPLORE CHANNEL <i class="fa fa-arrow-right"></i></a></div>
+<div class="stats"><div class="stat"><i class="fab fa-youtube"></i><strong>YOUTUBE</strong><small>Official channel</small></div><div class="stat"><i class="fa fa-gamepad"></i><strong>GAMING</strong><small>Gaming content</small></div><div class="stat"><i class="fa fa-video"></i><strong>VIDEOS</strong><small>Latest uploads</small></div><div class="stat"><i class="fa fa-users"></i><strong>COMMUNITY</strong><small>Join the community</small></div></div>
+</div></div></section>
+
+<section class="videos" id="videos"><div class="container">
+<div class="heading"><h2>LATEST <span class="red">VIDEOS</span></h2><div class="line"></div><p>Latest uploads from the Dollar WOW Hub YouTube channel</p></div>
+<div class="video-grid" id="videoGrid"><div class="loading"><i class="fa fa-spinner fa-spin"></i> Loading latest videos...</div></div>
+<div style="text-align:center;margin-top:35px"><a class="btn" href="https://www.youtube.com/channel/UC30AkBtw5xNL9eRsEMNzZ2w/videos" target="_blank" rel="noopener">VIEW ALL VIDEOS <i class="fa fa-arrow-right"></i></a></div>
+</div></section>
+
+<section id="contact"><div class="container">
+<div class="heading"><h2>GET IN <span class="red">TOUCH</span></h2><div class="line"></div><p>Business inquiries, collaborations and questions</p></div>
+<div class="contact-grid">
+<div class="contact-info"><h3>CONTACT DOLLAR WOW HUB</h3><p>For business inquiries, collaborations, gaming projects and other questions, send a message.</p><div class="contact-item"><i class="fa fa-envelope"></i><span id="contactEmail">sajidkhan03404469538@gmail.com</span></div><div class="contact-item"><i class="fab fa-youtube"></i><span>Dollar WOW Hub</span></div><div class="contact-item"><i class="fa fa-globe"></i><span>Pakistan</span></div></div>
+<form class="form" id="contactForm"><input id="senderName" placeholder="Your name" required><input id="senderEmail" type="email" placeholder="Your email" required><input id="senderSubject" placeholder="Subject" required><textarea id="senderMessage" placeholder="Write your message..." required></textarea><button class="btn" type="submit"><i class="fa fa-paper-plane"></i> SEND MESSAGE</button><p class="hint">This static HTML form opens your email app. For direct website message delivery, connect a secure form service or PHP backend.</p></form>
+</div></div></section>
+
+<footer><div class="container"><a class="logo" href="#home">DOLLAR<span>WOW</span>HUB</a><p>Gaming • Creativity • Entertainment</p><div class="socials"><a href="https://www.youtube.com/@dollarwowhub" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a><a href="mailto:sajidkhan03404469538@gmail.com" aria-label="Email"><i class="fa fa-envelope"></i></a></div><p class="copy">© <span id="year"></span> DOLLAR WOW HUB. All rights reserved.</p></div></footer>
+
+<button class="admin-fab" id="adminOpen" title="Admin editor" aria-label="Open admin editor"><i class="fa fa-user-shield"></i></button>
+<div class="modal" id="adminModal"><div class="admin">
+<div style="display:flex;justify-content:space-between;align-items:center"><h2>DOLLAR <span class="red">WOW HUB</span> ADMIN</h2><button class="btn outline" id="adminClose" type="button" aria-label="Close">✕</button></div>
+<div id="loginPanel"><p class="hint">Demo editor login. This static HTML version is not secure for production administration.</p><label>Username</label><input id="adminUser" autocomplete="username" placeholder="Username"><label>Password</label><input id="adminPass" type="password" autocomplete="current-password" placeholder="Password"><p class="msg" id="loginError"></p><button class="btn" id="loginBtn" type="button"><i class="fa fa-lock"></i> LOGIN</button></div>
+<div id="editorPanel" style="display:none">
+<label>Hero heading</label><input id="editHero">
+<label>Hero description</label><textarea id="editDescription"></textarea>
+<label>About channel</label><textarea id="editAbout"></textarea>
+<label>Contact email</label><input id="editEmail" type="email">
+<div class="admin-actions"><button class="btn" id="saveBtn" type="button"><i class="fa fa-save"></i> SAVE CHANGES</button><button class="btn secondary" id="logoutBtn" type="button">LOG OUT</button></div>
+<p class="hint">Edits are saved only in this browser using localStorage. For real admin security and shared updates across devices, use the included PHP backend package instead.</p>
+</div>
+</div></div>
+
+<script>
+const CHANNEL_ID = "UC30AkBtw5xNL9eRsEMNzZ2w";
+const CHANNEL_RSS = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`;
+const videoGrid = document.getElementById("videoGrid");
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[c]));
+}
+function getVideoId(guid) {
+  const match = String(guid || "").match(/yt:video:([A-Za-z0-9_-]+)/);
+  if (match) return match[1];
+  const urlMatch = String(guid || "").match(/[?&]v=([A-Za-z0-9_-]+)/);
+  return urlMatch ? urlMatch[1] : null;
+}
+async function loadLatestVideos() {
+  try {
+    const endpoint = "https://api.rss2json.com/v1/api.json?rss_url=" + encodeURIComponent(CHANNEL_RSS);
+    const response = await fetch(endpoint);
+    if (!response.ok) throw new Error("RSS service unavailable");
+    const feed = await response.json();
+    if (feed.status !== "ok" || !Array.isArray(feed.items)) throw new Error("Invalid feed");
+    const items = feed.items.map(item => ({...item, videoId:getVideoId(item.guid)}))
+      .filter(item => item.videoId).slice(0,9);
+    if (!items.length) throw new Error("No videos");
+    videoGrid.innerHTML = items.map(item => `
+      <article class="video">
+        <a class="thumb" href="https://www.youtube.com/watch?v=${encodeURIComponent(item.videoId)}" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/${encodeURIComponent(item.videoId)}/hqdefault.jpg" alt="${escapeHTML(item.title)}" loading="lazy">
+          <span class="play"><i class="fa fa-play"></i></span>
+        </a>
+        <div class="vinfo"><h3>${escapeHTML(item.title)}</h3>
+          <p><i class="fa fa-calendar"></i> ${escapeHTML((item.pubDate || "").slice(0,10))}</p>
+          <a href="https://www.youtube.com/watch?v=${encodeURIComponent(item.videoId)}" target="_blank" rel="noopener">WATCH VIDEO <i class="fa fa-arrow-right"></i></a>
+        </div>
+      </article>`).join("");
+  } catch (error) {
+    videoGrid.innerHTML = `<div class="loading">Could not load videos right now. <a style="color:#ff5555" href="https://www.youtube.com/channel/${CHANNEL_ID}/videos" target="_blank" rel="noopener">Watch on YouTube</a>.</div>`;
+  }
+}
+loadLatestVideos();
+
+document.getElementById("year").textContent = new Date().getFullYear();
+const burger = document.getElementById("burger");
+const navLinks = document.getElementById("navLinks");
+burger.addEventListener("click", () => navLinks.classList.toggle("open"));
+document.querySelectorAll(".links a").forEach(link => link.addEventListener("click", () => navLinks.classList.remove("open")));
+
+document.getElementById("contactForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const name = document.getElementById("senderName").value.trim();
+  const email = document.getElementById("senderEmail").value.trim();
+  const subject = document.getElementById("senderSubject").value.trim();
+  const message = document.getElementById("senderMessage").value.trim();
+  const body = `Name: ${name}%0AEmail: ${email}%0A%0A${encodeURIComponent(message)}`;
+  window.location.href = `mailto:${document.getElementById("contactEmail").textContent.trim()}?subject=${encodeURIComponent(subject)}&body=${body}`;
+});
+
+const modal = document.getElementById("adminModal");
+const loginPanel = document.getElementById("loginPanel");
+const editorPanel = document.getElementById("editorPanel");
+const defaults = {
+  hero: "WELCOME TO DOLLAR WOW HUB",
+  description: "Gaming, creativity and entertainment. Explore PUBG Mobile, WOW maps, challenges and the latest videos.",
+  about: "Dollar WOW Hub is a gaming content channel featuring PUBG Mobile, WOW maps, creative gameplay and gaming entertainment. Subscribe and become part of the community!",
+  email: "sajidkhan03404469538@gmail.com"
+};
+function currentContent() {
+  try { return {...defaults, ...JSON.parse(localStorage.getItem("dwh_content") || "{}")}; }
+  catch { return {...defaults}; }
+}
+function renderContent() {
+  const data = currentContent();
+  document.getElementById("heroTitle").innerHTML = escapeHTML(data.hero).replace(/DOLLAR WOW HUB/i, "<span>DOLLAR WOW HUB</span>");
+  document.getElementById("heroDescription").textContent = data.description;
+  document.getElementById("aboutText").textContent = data.about;
+  document.getElementById("contactEmail").textContent = data.email;
+}
+function fillEditor() {
+  const data = currentContent();
+  document.getElementById("editHero").value = data.hero;
+  document.getElementById("editDescription").value = data.description;
+  document.getElementById("editAbout").value = data.about;
+  document.getElementById("editEmail").value = data.email;
+}
+renderContent();
+
+document.getElementById("adminOpen").addEventListener("click", () => { modal.classList.add("show"); });
+document.getElementById("adminClose").addEventListener("click", () => modal.classList.remove("show"));
+modal.addEventListener("click", event => { if (event.target === modal) modal.classList.remove("show"); });
+
+document.getElementById("loginBtn").addEventListener("click", () => {
+  const username = document.getElementById("adminUser").value;
+  const password = document.getElementById("adminPass").value;
+  // DEMO ONLY: client-side credentials are visible to anyone inspecting this file.
+  if (username === "@sajiddollarwowhub" && password === "sajiddollarwowhub") {
+    document.getElementById("loginError").textContent = "";
+    loginPanel.style.display = "none";
+    editorPanel.style.display = "block";
+    fillEditor();
+  } else {
+    document.getElementById("loginError").textContent = "Incorrect username or password.";
+  }
+});
+document.getElementById("saveBtn").addEventListener("click", () => {
+  const email = document.getElementById("editEmail").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert("Please enter a valid email address."); return;
+  }
+  const data = {
+    hero: document.getElementById("editHero").value.trim(),
+    description: document.getElementById("editDescription").value.trim(),
+    about: document.getElementById("editAbout").value.trim(),
+    email
+  };
+  localStorage.setItem("dwh_content", JSON.stringify(data));
+  renderContent();
+  alert("Changes saved in this browser.");
+});
+document.getElementById("logoutBtn").addEventListener("click", () => {
+  editorPanel.style.display = "none";
+  loginPanel.style.display = "block";
+  document.getElementById("adminPass").value = "";
+});
+</script>
+</body>
+</html>
